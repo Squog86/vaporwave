@@ -169,6 +169,7 @@ footer {
   padding-top: 16px;
   margin-top: 32px;
 }
+
 /* Theme Toggle & Mallsoft Mode */
 #theme-toggle {
   margin-top: 12px;
@@ -193,11 +194,19 @@ footer {
 }
 
 body.mallsoft-mode {
-  background-color: #19053b;
+  background-color: #2b1055;
+  color: #fff0f5;
 }
 
 body.mallsoft-mode header,
 body.mallsoft-mode #origins,
 body.mallsoft-mode .content-box {
-  border-color: #ff66b2;
+  background-color: #4a154b;
+  border-color: #00f0ff;
+}
+
+body.mallsoft-mode h1,
+body.mallsoft-mode h2,
+body.mallsoft-mode h3 {
+  color: #00f0ff;
 }
