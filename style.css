@@ -169,3 +169,35 @@ footer {
   padding-top: 16px;
   margin-top: 32px;
 }
+/* Theme Toggle & Mallsoft Mode */
+#theme-toggle {
+  margin-top: 12px;
+  padding: 10px 18px;
+  background-color: #240046;
+  color: #00f0ff;
+  border: 2px solid #00f0ff;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#theme-toggle:hover {
+  background-color: #00f0ff;
+  color: #0d0221;
+}
+
+#theme-toggle:focus {
+  outline: 3px solid #ff66b2;
+  outline-offset: 2px;
+}
+
+body.mallsoft-mode {
+  background-color: #19053b;
+}
+
+body.mallsoft-mode header,
+body.mallsoft-mode #origins,
+body.mallsoft-mode .content-box {
+  border-color: #ff66b2;
+}
