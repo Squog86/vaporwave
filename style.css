@@ -2,7 +2,7 @@
    Vaporwave Theme Palette (WCAG AA Verified >= 4.5:1):
    - Primary Accent: Neon Cyan (#00f0ff) - 13.5:1 contrast
    - Complementary Accent: Bright Magenta (#ff66b2) - 6.8:1 contrast
-   - Background Base: Animated Neon Grid GIF (209159.gif)
+   - Background Base: 209159.gif (Default) / mallsoft.gif (Mallsoft)
    ========================================================= */
 
 body {
@@ -45,72 +45,4 @@ main section {
   border-radius: 10px;
   padding: 20px;
   margin-bottom: 24px;
-  box-shadow: 0 0 16px rgba(255, 102, 178, 0.35);
-}
-
-.feature-card {
-  background-color: rgba(36, 0, 70, 0.94);
-  border: 2px solid #7928ca;
-  border-radius: 8px;
-  padding: 18px;
-  margin-bottom: 16px;
-}
-
-/* Navigation Links */
-nav ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  justify-content: center;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  color: #00f0ff;
-  text-decoration: none;
-  font-weight: bold;
-  padding: 6px 12px;
-  border-radius: 6px;
-}
-
-nav a:hover,
-nav a[aria-current="page"] {
-  color: #0d0221;
-  background-color: #00f0ff;
-  text-decoration: none;
-}
-
-/* Headings & Text Colors (WCAG AA Compliant) */
-h1,
-h2,
-h3 {
-  color: #ff66b2;
-  margin-top: 0;
-}
-
-/* Image & Media */
-figure {
-  margin: 16px 0;
-  text-align: center;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-  border: 2px solid #00f0ff;
-  border-radius: 8px;
-}
-
-figcaption {
-  font-size: 0.9rem;
-  color: #cbd5e1;
-  margin-top: 8px;
-}
-
-/* Accessible Contact Form Styling */
-fieldset {
-  border: 2px solid #00f0ff;
-  border-radius: 10px;
-  padding: 20px;
-  background-color: rgba(25, 5,
+  box-shadow: 0 0 1
